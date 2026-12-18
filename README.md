@@ -22,6 +22,7 @@ Each example is kept in a topic-specific directory and is intended to demonstrat
 | `sorting/` | Bubble, selection, and insertion sort algorithms |
 | `stack/` | Stack operations and stack problems |
 | `strings/` | String operations and string-based problems |
+| `two_d_arrays/` | Two-dimensional array and matrix problems |
 
 ## Prerequisites
 

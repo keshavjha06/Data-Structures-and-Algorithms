@@ -1,4 +1,4 @@
-package arrays;
+package multidimensionalarrays;
 
 import java.util.Scanner;
 
