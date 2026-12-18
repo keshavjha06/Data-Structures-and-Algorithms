@@ -22,19 +22,12 @@ Each example is kept in a topic-specific directory and is intended to demonstrat
 | `sorting/` | Bubble, selection, and insertion sort algorithms |
 | `stack/` | Stack operations and stack problems |
 | `strings/` | String operations and string-based problems |
-| `two_d_arrays/` | Two-dimensional array and matrix problems |
+| `multidimensionalarrays/` | Two-dimensional array and matrix problems |
 
 ## Prerequisites
 
 - Java Development Kit (JDK) 8 or later
 - A Java IDE or a terminal
-
-Check whether Java is installed:
-
-```bash
-java -version
-javac -version
-```
 
 ## Running an Example
 
