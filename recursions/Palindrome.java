@@ -1,12 +1,9 @@
 package recursions;
 
-import java.util.Scanner;
-
 public class Palindrome {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-       String str = sc.nextLine().toLowerCase();
-       System.out.println(isPalindrome(str));
+        String str = "racecar";
+        System.out.println(isPalindrome(str));
 
     }
 

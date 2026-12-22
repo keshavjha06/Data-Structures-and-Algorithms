@@ -1,12 +1,9 @@
 package recursions;
 
-import java.util.Scanner;
-
 public class PowerOfNumber {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int x = sc.nextInt();
-        int n = sc.nextInt();
+        int x = 2;
+        int n = 3;
         System.out.println(pow(x, n));
 
     }
