@@ -4,7 +4,6 @@ public class Palindrome {
     public static void main(String[] args) {
         String str = "racecar";
         System.out.println(isPalindrome(str));
-
     }
 
     static boolean isPalindrome(String s) {
